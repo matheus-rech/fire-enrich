@@ -1,6 +1,7 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
+    // Relaxed for tests to allow unused import destructuring or placeholder parameters
     "noUnusedLocals": false,
     "noUnusedParameters": false
   }
